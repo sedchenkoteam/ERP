@@ -224,8 +224,7 @@
    "fieldtype": "Link",
    "in_global_search": 1,
    "label": "Sales Order",
-   "options": "Sales Order",
-   "read_only_depends_on": "subcontracting_inward_order"
+   "options": "Sales Order"
   },
   {
    "fieldname": "project",
@@ -645,7 +644,7 @@
  "image_field": "image",
  "is_submittable": 1,
  "links": [],
- "modified": "2025-08-22 17:02:05.863910",
+ "modified": "2025-09-05 01:51:04.324121",
  "modified_by": "Administrator",
  "module": "Manufacturing",
  "name": "Work Order",
